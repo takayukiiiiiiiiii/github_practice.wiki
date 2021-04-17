@@ -1,1 +1,1 @@
-[cendrillon](https://tomosta.jp)
+[WORLDTRIGGER](https://w.wiki/3CRJ)
