@@ -1,1 +1,1 @@
-[WORLDTRIGGER](https://w.wiki/3CRJ)
+[WORLD TRIGGER](https://w.wiki/3CRJ)
